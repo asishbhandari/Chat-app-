@@ -1,0 +1,11 @@
+.messages {
+  width: 60%;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.message-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}

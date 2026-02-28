@@ -1,0 +1,6 @@
+[submodule "backend"]
+	path = backend
+	url = https://github.com/asishbhandari/ChatAppBackend.git
+[submodule "lambdaFucntion"]
+	path = lambdaFucntion
+	url = https://asishbhandari/Chat-app-lamba-function.git

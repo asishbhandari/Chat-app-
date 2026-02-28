@@ -1,0 +1,28 @@
+.chats {
+  width: 40%;
+  margin-right: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.chat-top {
+  display: flex;
+  justify-content: space-between;
+}
+.chat-item {
+  cursor: pointer;
+  border-radius: 0.3rem;
+  padding-inline: 0.4rem;
+  padding-block: 0.2rem;
+}
+
+.group-chat {
+  border: 1px solid gray;
+  background-color: #f94747;
+  color: white;
+  border-radius: 0.5rem;
+  padding-block: 0.2rem;
+  padding-inline: 0.3rem;
+  cursor: pointer;
+}

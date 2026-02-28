@@ -1,0 +1,182 @@
+.topNav {
+  height: 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  background-color: #f94747;
+  color: white;
+}
+
+.image-div {
+  height: 100%;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.image-div img {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  cursor: pointer;
+  object-fit: cover;
+}
+
+/* modal css */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+/* Modal Content */
+.modal {
+  background-color: white;
+  width: 400px;
+  padding: 20px;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  position: relative;
+  z-index: 1001; /* Stays on top of the overlay */
+  text-align: center;
+  color: #0e2a4a;
+}
+
+/* Close Button */
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* Search Input */
+.search-input {
+  width: 80%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border-radius: 0.5rem;
+  border: 1px solid #ddd;
+}
+
+/* User List */
+.user-list {
+  max-height: 200px;
+  overflow-y: auto;
+}
+.searchDiv {
+  display: flex;
+  border: 1px solid gray;
+  background-color: white;
+  border-radius: 0.5rem;
+  align-items: center;
+  padding: 0.2rem;
+  gap: 0.5rem;
+  color: #0e2a4a;
+  cursor: pointer;
+  /* text-align: center; */
+}
+.searchDiv input {
+  border: none;
+  outline: none;
+}
+/* Individual User Items */
+.user-item {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+  cursor: pointer;
+}
+
+.notifications-dropdown {
+  position: absolute;
+  top: 40px; /* Adjust to align below the bell icon */
+  right: 60px; /* Adjust to align with the bell icon */
+  background-color: white;
+  color: black;
+  width: 200px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 10px;
+  z-index: 100;
+}
+
+.notifications-dropdown ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+.notifications-dropdown li {
+  padding: 5px 10px;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+  &:hover {
+    background-color: #f94747;
+    color: white;
+  }
+}
+
+.notifications-dropdown li:last-child {
+  border-bottom: none;
+}
+
+.profile-options-dropdown {
+  position: absolute;
+  top: 40px; /* Adjust to align below the profile image */
+  right: 10px; /* Adjust to align with the profile image */
+  background-color: white;
+  color: black;
+  width: 100px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 10px;
+  z-index: 100;
+}
+
+.profile-options-dropdown button {
+  background: none;
+  border: none;
+  color: #f94747;
+  font-size: medium;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 5px;
+  width: 100%;
+  text-align: center;
+}
+
+.notification {
+  position: relative;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.notification-top {
+  position: absolute;
+  bottom: 2px;
+  right: -5px;
+  border-radius: 50%;
+  background-color: white;
+  height: 15px;
+  width: 15px;
+  font-size: small;
+  color: #f94747;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 700;
+}
